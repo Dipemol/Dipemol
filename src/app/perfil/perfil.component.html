@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Inter+Tight:wght@100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Overlay de imagen de fondo con fade out -->
+    <div id="bg-overlay" class="bg-overlay"></div>
+    <div id="parallax-bg">
+      <div id="dc">
+        <a href="https://discord.com/users/200607498460332032" target="_blank">
+          <img src="https://lanyard.cnrad.dev/api/200607498460332032?theme=dark&showDisplayName=true&borderRadius=0px&idleMessage=Aqu%C3%AD%20aparecer%C3%A1%20mi%20actividad" alt="Dipemol"/>
+        </a>
+        <div id="redes">
+          <button class="git" (click)="openLink('https://github.com/Dipemol')">GitHub</button>
+          <button class="git" (click)="openLink('https://steamcommunity.com/profiles/76561198142208223/')">Steam</button>
+          <button class="git" (click)="openLink('https://vrchat.com/home/user/usr_1614f7f7-d720-480f-8b41-2e15875c17a9')">VRChat</button>
+          <button class="git" [routerLink]="'/Comisiones'">Comisiones</button>
+        </div>
+      </div>
+      <!-- Botón de control de audio -->
+      <button id="audio-control" class="audio-btn" (click)="toggleAudio()">
+        <img id="audio-icon" src="/images/volumen.png" alt="Audio">
+      </button>
+    </div>
+    <!-- Elemento de audio -->
+    <audio id="background-audio" loop>
+      <source src="/audios/background.mp3" type="audio/mpeg">
+    </audio>
+    <router-outlet></router-outlet>
+  </body>
+</html>
+

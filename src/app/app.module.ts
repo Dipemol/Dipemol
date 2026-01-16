@@ -3,12 +3,16 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { ComisionesComponent } from './comisiones/comisiones.component';
+import { PerfilComponent } from './perfil/perfil.component';
 
 
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    ComisionesComponent,
+    PerfilComponent
   ],
   imports: [
     BrowserModule,
